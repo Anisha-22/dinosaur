@@ -1,0 +1,306 @@
+
+ 
+body{background-color: rgb(179, 233, 247);} 
+
+
+#dino:hover{background-color:red;}
+
+#grass{background-color: rgb(181, 253, 181);
+height: 10000px;
+width: 10000px;
+display: inline-block;
+position: fixed;
+margin-top: 350px;}
+
+#head{height: 60px;
+width: 115px;
+
+background-color: black;
+border: 2px;
+display: inline-block;
+position: fixed;
+margin-left: 550px;
+margin-top: 10px;
+} 
+
+
+
+
+#chomu{height: 60px;
+    width: 120px;
+   
+    background-color:black;
+    border: 2px;
+    display: inline-block;
+    position: fixed;
+    margin-left: 530px;
+    margin-top: 2px;}
+
+#mouth{height: 15px;
+width: 95px;
+background-color: black;
+border: 2px;
+display: inline-block;
+position: fixed;
+margin-left: 550px;
+margin-top: 85px;}
+
+
+#eyes{height: 15px;
+width: 15px;
+background-color: white;
+border: 2px;
+display: inline-block;
+position: absolute;
+margin-left: 40px;
+margin-top: 10px;
+z-index: 10;
+}
+
+
+
+ #brain{height: 90px;
+    width: 100px;
+
+    background-color: black;
+    border: 2px;
+display: inline-block;
+position: absolute;
+margin-left: 500px;
+margin-top: 10px;
+}
+
+#body{height: 150px;
+width: 85px;
+background-color: black;
+border: 2px;
+position: fixed;
+margin-left: 500px;
+margin-top: 60px;} 
+
+
+
+
+#hand{height: 15px;
+width: 40px;
+background-color: black;
+border: 2px;
+display: inline-block;
+position: fixed;
+margin-left: 580px;
+margin-top: 110px;
+}
+
+
+
+#finger{height: 30px;
+    width: 15px;
+    background-color: black;
+    border: 2px;
+    display: inline-block;
+    position: fixed;
+    margin-left: 605px;
+    margin-top: 110px;}
+
+
+
+
+
+
+    #back{height: 160px;
+        width: 90px;
+        background-color: black;
+        border: 2px;
+        position: fixed;
+        margin-left: 480px;
+        margin-top: 70px;}
+
+
+
+
+        #shoulder{height: 160px;
+            width: 90px;
+            background-color: black;
+            border: 2px;
+            position: fixed;
+            margin-left: 460px;
+            margin-top: 90px;}
+
+
+
+              #nose{height: 160px;
+                width: 50px;
+                background-color: black;
+                border: 2px;
+                position: fixed;
+                margin-left: 450px;
+                margin-top: 90px;}  
+
+
+
+            #coller{height: 160px;
+                width: 70px;
+                background-color: black;
+                border: 2px;
+                position: fixed;
+                margin-left: 470px;
+                margin-top: 100px;}
+
+
+
+
+                #ears{height: 160px;
+                    width: 30px;
+                    background-color: rgb(7, 7, 7);
+                    border: 2px;
+                    position: fixed;
+                    margin-left: 430px;
+                    margin-top: 100px;}
+                    
+
+
+
+                    #feet{height: 160px;
+                        width: 25px;
+                        background-color: rgb(7, 7, 7);
+                        border: 2px;
+                        position: fixed;
+                        margin-left: 420px;
+                        margin-top: 110px;}
+
+
+
+
+                        #pagal{height: 150px;
+                            width: 25px;
+                            background-color: rgb(7, 7, 7);
+                            border: 2px;
+                            position: fixed;
+                            margin-left: 410px;
+                            margin-top: 120px;}
+
+        
+
+
+                #leg{height: 50px;
+                    width: 20px;
+                    background-color: black;
+                    border: 2px;
+                    display: inline-block;
+                    position: fixed;
+                    margin-left: 500px;
+                    margin-top: 260px;}
+
+
+
+                    #foot{height: 15px;
+                        width: 30px;
+                        background-color: black;
+                        border: 2px;
+                        display: inline-block;
+                        position: fixed;
+                        margin-left: 500px;
+                        margin-top: 300px;}
+
+
+
+                        
+                        
+                        #legs{height: 45px;
+                            width: 20px;
+                            background-color: black;
+                            border: 2px;
+                            display: inline-block;
+                            position: fixed;
+                            margin-left: 410px;
+                            margin-top: 270px;}
+
+
+
+                            #toe{height: 15px;
+                                width: 20px;
+                                background-color: black;
+                                border: 2px;
+                                display: inline-block;
+                                position: fixed;
+                                margin-left: 430px;
+                                margin-top: 300px;}
+
+
+
+
+
+
+                                #tail{height: 120px;
+                                    width: 20px;
+                                    background-color:black;
+                                    border: 2px;
+                                    display: inline-block;
+                                    position: fixed;
+                                    margin-left: 390px;
+                                    margin-top: 130px;}
+
+
+
+                                    #tall{height: 100px;
+                                        width: 15px;
+                                        background-color:black;
+                                        border: 2px;
+                                        display: inline-block;
+                                        position: fixed;
+                                        margin-left: 375px;
+                                        margin-top: 140px;}
+
+
+
+                                        #small{height: 90px;
+                                            width: 15px;
+                                            background-color:black;
+                                            border: 2px;
+                                            display: inline-block;
+                                            position: fixed;
+                                            margin-left: 365px;
+                                            margin-top: 140px;}
+
+
+                                            #super{height: 70px;
+                                                width: 30px;
+                                                background-color:black;
+                                                border: 2px;
+                                                display: inline-block;
+                                                position: fixed;
+                                                margin-left: 355px;
+                                                margin-top: 140px;}
+
+
+
+                                                #idk{height: 70px;
+                                                    width: 15px;
+                                                    background-color:black;
+                                                    border: 2px;
+                                                    display: inline-block;
+                                                    position: fixed;
+                                                    margin-left: 340px;
+                                                    margin-top: 130px;}
+
+
+
+                                                    #lol{height: 70px;
+                                                        width: 15px;
+                                                        background-color:black;
+                                                        border: 2px;
+                                                        display: inline-block;
+                                                        position: fixed;
+                                                        margin-left: 325px;
+                                                        margin-top: 110px;}
+
+
+
+                                                        #shut{height: 70px;
+                                                            width: 15px;
+                                                            background-color:black;
+                                                            border: 2px;
+                                                            display: inline-block;
+                                                            position: fixed;
+                                                            margin-left: 315px;
+                                                            margin-top: 90px;}
